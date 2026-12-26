@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=66f85b3fab3dbd6f03d7cf15a7114c6b92ae3d94614ce35d69375f2a376d71c2 -->
+<!-- phil-dev source-sha256=fb7fc272c42ff07a82ca713ba6ca322489b143e7ad0f8b2f8a6595fd5c5f68c0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `tilttek/larp-timeline` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-26
+
+### Modifié
+
+- Accepte `tilttek/fantasy-calendar` 0.2.
 
 ## 0.1.0-alpha - 2026-12-08
 
